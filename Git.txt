@@ -1,4 +1,5 @@
 inicio da aula de git
 continuação da aula
 nova versão
-versão do github
+versão do GitHub
+trabalhando no pc de casa
